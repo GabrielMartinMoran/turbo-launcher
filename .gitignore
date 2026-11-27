@@ -1,0 +1,41 @@
+# Local PAS and agent state.
+.pas/
+.agents/
+skills-lock.json
+.opencode/
+.claude/
+.codegraph/
+
+# Compiled output and dependency directories.
+target/
+node_modules/
+dist/
+build/
+coverage/
+test-results/
+vendor/
+__pycache__/
+.venv/
+venv/
+.cache/
+
+# Developer and editor state.
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating-system metadata.
+.DS_Store
+Thumbs.db
+
+# Local environment files and credentials.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519

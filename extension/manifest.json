@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Turbo Launcher for Brave",
+  "version": "0.1.0",
+  "description": "Save the current page and manage the same saved links as the Turbo Launcher.",
+  "incognito": "not_allowed",
+  "permissions": ["nativeMessaging", "activeTab", "favicon"],
+  "optional_permissions": ["tabs"],
+  "action": {
+    "default_title": "Save page in Turbo Launcher",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "service-worker.mjs",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

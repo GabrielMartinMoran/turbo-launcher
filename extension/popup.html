@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Turbo Launcher</title>
+    <link rel="stylesheet" href="extension.css" />
+  </head>
+  <body class="popup">
+    <main>
+      <header class="masthead">
+        <span class="mark" aria-hidden="true"></span>
+        <h1>Turbo Launcher</h1>
+      </header>
+
+      <p id="status" class="status" role="status" aria-live="polite">
+        Checking this page…
+      </p>
+
+      <section id="saved" class="saved" hidden>
+        <p class="saved-label">Saved page</p>
+        <p id="saved-name" class="saved-name"></p>
+      </section>
+
+      <form id="save-form" class="save-form" hidden>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" maxlength="200" autocomplete="off" />
+        <button id="save" class="primary" type="submit">Save this page</button>
+      </form>
+
+      <footer>
+        <button id="options" class="quiet" type="button">Manage saved links</button>
+      </footer>
+    </main>
+    <script type="module" src="popup.mjs"></script>
+  </body>
+</html>

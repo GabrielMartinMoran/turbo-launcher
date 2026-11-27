@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Turbo Launcher saved links</title>
+    <link rel="stylesheet" href="extension.css" />
+  </head>
+  <body class="options">
+    <main>
+      <header class="masthead">
+        <span class="mark" aria-hidden="true"></span>
+        <div>
+          <h1>Turbo Launcher saved links</h1>
+          <p class="lede">
+            These links are shared with the launcher. Saving a page here uses the
+            same catalog, so edits appear in both places after the write commits.
+          </p>
+        </div>
+      </header>
+
+      <p id="status" class="status" role="status" aria-live="polite">
+        Loading saved links…
+      </p>
+
+      <section class="panel" aria-labelledby="saved-heading">
+        <div class="panel-head">
+          <h2 id="saved-heading">Saved links</h2>
+          <button id="add" class="primary" type="button">Add a link</button>
+        </div>
+        <ul id="links" class="link-list"></ul>
+      </section>
+
+      <section class="panel" aria-labelledby="tabs-heading">
+        <div class="panel-head">
+          <h2 id="tabs-heading">Live tabs</h2>
+          <button id="tabs-toggle" class="primary" type="button" aria-pressed="false" disabled>
+            Checking tab access…
+          </button>
+        </div>
+        <p id="tabs-status" class="status" role="status" aria-live="polite">
+          Tab access is off. The launcher shows saved links only.
+        </p>
+        <p class="hint">
+          Turning this on asks Brave for tab access. The launcher can then search
+          and switch to open tabs in this normal profile. Tab titles and addresses
+          stay in memory and are never saved. Turning it off removes access and
+          clears the live list.
+        </p>
+      </section>
+
+      <form id="link-form" class="panel form" hidden>
+        <h2 id="form-title">Add a saved link</h2>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" maxlength="200" autocomplete="off" required />
+
+        <label for="url">Web address</label>
+        <input id="url" name="url" type="url" inputmode="url" autocomplete="off" required />
+
+        <fieldset>
+          <legend>Icon</legend>
+          <label for="icon-file">Image file (PNG, JPEG, or WebP, 2 MiB maximum)</label>
+          <input id="icon-file" name="icon-file" type="file" accept="image/png,image/jpeg,image/webp" />
+
+          <label for="icon-url">Or a direct image URL</label>
+          <input id="icon-url" name="icon-url" type="url" inputmode="url" autocomplete="off" />
+          <p class="hint">
+            Choose one icon source. The image is validated by the launcher, and
+            Brave's cached favicon is used only when a page save can supply it
+            safely.
+          </p>
+        </fieldset>
+
+        <div class="actions">
+          <button id="submit" class="primary" type="submit">Add link</button>
+          <button id="cancel" class="quiet" type="button">Cancel</button>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="options.mjs"></script>
+  </body>
+</html>

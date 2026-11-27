@@ -1,0 +1,7 @@
+{
+  "name": "io.github.gabrielmoran.turbo_launcher",
+  "description": "Turbo Launcher native messaging host. Replace __HOST_PATH__ with the absolute path to the release host binary and __EXTENSION_ID__ with the installed Brave extension id.",
+  "path": "__HOST_PATH__",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://__EXTENSION_ID__/"]
+}
